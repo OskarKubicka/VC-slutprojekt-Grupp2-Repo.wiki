@@ -301,7 +301,7 @@ p{
 	}
 }
 ```
-<br><br><br><br><br>
+<br><br><br>
 **[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
 ```
 .message-card{
@@ -337,7 +337,7 @@ p{
       remove(ref(db, `${childKey}`));
     });
 ```
-<br><br><br><br><br>
+<br><br><br>
 **[Ignacio-cl** - Hover effect on message box<br>
 ```
 {
