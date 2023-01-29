@@ -91,4 +91,9 @@
     });
 ```
 **[Ignacio-cl** - Hover effect on message box<br>
+```
+{
+    "liveServer.settings.port": 5501
+} 
+```
 **[Elli2022]** - CSS styling on send button<br>
