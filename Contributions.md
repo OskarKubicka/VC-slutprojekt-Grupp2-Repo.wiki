@@ -48,5 +48,11 @@
     color:white
 }
 ```
+```
+ messageOutput.addEventListener('click', ()=>{
+      if(confirm("ta bort meddelandet?"))  // confirmbox ifall de trycker ok så körs remove  -Alrik He
+      remove(ref(db, `${childKey}`));
+    });
+```
 **[Ignacio-cl** - Hover effect on message box<br>
 **[Elli2022]** - CSS styling on send button<br>
