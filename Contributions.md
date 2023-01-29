@@ -20,5 +20,33 @@
 
 **[louisekanizsai]** - Gradient animation on input container<br>
 **[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
+```
+.message-card{
+    width:fit-content
+}
+
+.message-par{
+    display: inline-block;
+}
+
+#messageDiv{
+    overflow-x: hidden; /* Hide horizontal scrollbar */
+}
+
+#text-input{
+    height: 8rem;
+    resize: horizontal;
+    max-width: 75%;
+}
+
+#input-container{
+    min-height: 18rem;
+}
+
+#text-button:focus,#text-button:active  {
+    outline: .5rem solid white;
+    color:white
+}
+```
 **[Ignacio-cl** - Hover effect on message box<br>
 **[Elli2022]** - CSS styling on send button<br>
