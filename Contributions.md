@@ -3,6 +3,77 @@
 ## Creators
 **Oskar Kubricka** - Project leader and database JS build<br>
 **Hampus** - JS developer<br>
+
+```
+<form>
+        <form id="userForm">
+            <p>Ange ett användarnamn samt ett meddelande som du vill skicka. För att ta bort meddelanden klickar du helt enkelt bara på dem.</p>
+            <div id="message-input-header">
+                <input id="username" placeholder="username"></input>
+                <input id="username" placeholder="username" required></input>
+            </div>
+            <textarea id="text-input"></textarea>
+            <button id="text-button" type="submit">Send</button>
+
+            <textarea id="text-input" required></textarea>
+            <button id="text-button" type="submit">Skicka</button>
+
+        </form>
+
+
+```
+```
+import { getDatabase, set, ref, push, update, onValue } from "https://www.gstatic.com/firebasejs/9.16.0/firebase-database.js";
+import { getDatabase, set, ref, push, update, onValue, remove } from "https://www.gstatic.com/firebasejs/9.16.0/firebase-database.js";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
+
+@@ -33,27 +33,18 @@ textBtn.addEventListener('click', createMessage);
+
+
+function createMessage(event) {
+  event.preventDefault();
+  getTimestamp();
+  //Kollar om användaren har fyllt i namn och ett meddelande
+  let isFormValid = document.getElementById('userForm').checkValidity();
+  if (!isFormValid) {
+    document.getElementById('userForm').reportValidity();
+  } else {
+
+  const userText = textInput.value;
+  const username = usernameInput.value;
+    event.preventDefault();
+    getTimestamp();
+
+    const userText = textInput.value;
+    const username = usernameInput.value;
+
+  //user måste ange ett username och ett message
+  if (username == "" && userText == "") {
+    alert("Username required & message-box cannot be empty")
+  }
+
+  else if (username == "") {
+    alert("Username required")
+  }
+
+  else if (userText == "") {
+    alert("Message-box cannot be empty")
+  }
+
+  else {
+    //Pushar message till databasen
+    push(ref(db, "/"), {
+
+@@ -81,6 +72,10 @@ onValue(ref(db, '/'), (snapshot) => {
+    console.log(childKey, childData);
+    const messageOutput = document.createElement('div');
+    messageDiv.prepend(messageOutput);
+    //Tar bort meddelanden som man klickar på
+    messageOutput.addEventListener('click', ()=>{
+      remove(ref(db, `${childKey}`));
+    });
+```
 **Martin Bugner** - Overall CSS design<br>
 ```
 *{
