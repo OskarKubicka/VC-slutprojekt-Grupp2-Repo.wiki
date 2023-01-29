@@ -7,6 +7,7 @@
 **Anton Petersson** - CSS Animations<br>
 
 ## Contributors
+
 **[Astborg]** - Added animation on h3-element and send button<br>
 
 ```
@@ -16,6 +17,11 @@
 ```
        <h3 class="animate__animated animate__bounceInRight">Ange ett användarnamn samt ett meddelande som du vill skicka. För att ta bort meddelanden klickar du på  dem.</h3>
 ```
+
+
+
+
+
 
 
 **[louisekanizsai]** - Gradient animation on input container<br>
