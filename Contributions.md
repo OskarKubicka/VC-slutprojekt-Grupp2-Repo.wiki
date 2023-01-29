@@ -20,7 +20,7 @@
 
 
 
-<br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br>
 
 
 
@@ -61,6 +61,7 @@
 	}
 }
 ```
+<br><br><br><br><br>
 **[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
 ```
 .message-card{
@@ -96,6 +97,7 @@
       remove(ref(db, `${childKey}`));
     });
 ```
+<br><br><br><br><br>
 **[Ignacio-cl** - Hover effect on message box<br>
 ```
 {
@@ -111,4 +113,14 @@
     rotate: -1.01deg;
 }    
 ```
+<br><br><br><br><br>
 **[Elli2022]** - CSS styling on send button<br>
+```
+@@ -68,6 +68,10 @@ button{
+   
+    background-color: rgb(238, 77, 104);
+    border-radius: 5px;
+    padding: 5px;
+
+
+```
