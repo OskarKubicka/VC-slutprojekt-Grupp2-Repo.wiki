@@ -304,7 +304,7 @@ p{
 }
 ```
 <br><br><br>
-**[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
+**[Timearchitecht]** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
 ```
 .message-card{
     width:fit-content
@@ -340,7 +340,7 @@ p{
     });
 ```
 <br><br><br>
-**[Ignacio-cl** - Hover effect on message box<br>
+**[Ignacio-cl]** - Hover effect on message box<br>
 ```
 {
     "liveServer.settings.port": 5501
