@@ -4,6 +4,102 @@
 **Oskar Kubricka** - Project leader and database JS build<br>
 **Hampus** - JS developer<br>
 **Martin Bugner** - Overall CSS design<br>
+```
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    outline: 0;
+}
+
+:root{
+    --bgDarkPink: hsl(350, 100%, 90%, 0.8);
+    --bgLight: hsl(0, 0%, 100%, 0.5);
+}
+
+body{
+    background-color: var(--bgDarkPink);
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    align-content: center;
+    padding-top: 1em;
+}
+
+article, div{
+    margin: 1em;
+    padding: 1em;
+    border-radius: 10px 35px;
+}
+
+#input-container{
+    background-color: var(--bgLight);
+    height: 30vh;
+    flex-basis: 80%;
+}
+
+#input-container h3{
+    color: hsl(350, 90%, 70%, 0.8);
+    padding: 0.5em;
+    text-align: center;
+}
+
+#input-container form{
+    display: flex;
+    flex-flow: row wrap;
+}
+
+form label{
+    flex-basis: 100%;
+    padding-bottom: 0.2em;
+}
+
+form input, textarea{
+    padding: 2px;
+    border-radius: 10px;
+}
+
+#username-input{
+    margin-bottom: 1em;
+}
+
+#text-input{
+    width: 90%;
+    height: 5em;
+    overflow: scroll;
+}
+
+button{
+    margin-left: 1em;
+    margin-top: 3em;
+    height: 2em;
+}
+
+#messageDiv{
+    background-color: var(--bgLight);
+    height: 55vh;
+    flex-basis: 80%;
+    overflow: scroll;
+}
+```
+```
+<body>
+    <main>
+        <article id="input-container">
+            <h3>Ange ett användarnamn samt ett meddelande som du vill skicka. För att ta bort meddelanden klickar du på
+                dem.</h3>
+            <form>
+                <label for="username-input">Alias:</label>
+                <input id="username-input" placeholder="username"></input>
+                <label for="text-input">Tanke:</label>
+                <textarea id="text-input" placeholder="message"></textarea>
+                <button id="text-button" type="submit">Skicka</button>
+            </form>
+        </article>
+```
+
+<br><br><br>
 **Anton Petersson** - CSS Animations<br>
 
 ```
@@ -50,6 +146,33 @@ p{
 
 
 ```
+```
+//username in messageCard
+    const usernamePar = document.createElement('p');
+    messageOutput.appendChild(usernamePar);
+    usernamePar.classList.add("username-par");
+    //message in messageCard
+    const messagePar = document.createElement('p');
+    messageOutput.appendChild(messagePar);
+    messagePar.classList.add("message-par");
+
+    const timestampText = document.createElement('p');
+    messageOutput.appendChild(timestampText);
+    timestampText.classList.add("time-stamp");
+
+
+    timestampText.innerText = childData.time;
+    usernamePar.innerText = childData.name;
+    messagePar.innerText = childData.message;
+    messageOutput.classList.add("messageCard");
+
+
+    messagePar.innerText = childData.name + ": " + childData.message;
+    /* messagePar.innerText = childData.name + ": " + childData.message; */
+
+  });
+});
+```
 
 ## Contributors
 
@@ -65,7 +188,7 @@ p{
 
 
 
-<br><br><br><br><br>
+<br><br><br>
 
 
 
