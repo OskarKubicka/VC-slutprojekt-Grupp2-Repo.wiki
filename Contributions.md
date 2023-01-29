@@ -2,7 +2,7 @@
 
 ## Creators
 <br><br>
-**Oskar Kubricka** - Project leader and database JS build<br>
+**Oskar Kubicka** - Project leader and database JS build<br>
 <br><br>
 **Hampus** - JS developer<br>
 
