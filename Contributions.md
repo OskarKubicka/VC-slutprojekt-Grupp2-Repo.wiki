@@ -1,0 +1,14 @@
+# Creators and contributors
+
+## Creators
+**Oskar Kubricka** - Project leader and database JS build<br>
+**Hampus** - JS developer<br>
+**Martin Bugner** - Overall CSS design<br>
+**Anton Petersson** - CSS Animations<br>
+
+## Contributors
+**[Astborg]** - Added animation on h3-element and send button<br>
+**[louisekanizsai]** - Gradient animation on input container<br>
+**[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
+**[Ignacio-cl** - Hover effect on message box<br>
+**[Elli2022]** - CSS styling on send button<br>
