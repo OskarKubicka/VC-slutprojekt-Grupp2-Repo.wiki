@@ -11,10 +11,12 @@
 
 ```
 "css/style.css">
-    <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 ```
+```
+       <h3 class="animate__animated animate__bounceInRight">Ange ett användarnamn samt ett meddelande som du vill skicka. För att ta bort meddelanden klickar du på  dem.</h3>
+```
+
 
 **[louisekanizsai]** - Gradient animation on input container<br>
 **[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
