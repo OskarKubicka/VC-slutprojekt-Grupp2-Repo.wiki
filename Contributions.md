@@ -74,7 +74,8 @@ function createMessage(event) {
       remove(ref(db, `${childKey}`));
     });
 ```
-**Martin Bugner** - Overall CSS design<br>
+<br><br><br>
+**Martin Bungner** - Overall CSS design<br>
 ```
 *{
     box-sizing: border-box;
