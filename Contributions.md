@@ -8,6 +8,10 @@
 
 ## Contributors
 **[Astborg]** - Added animation on h3-element and send button<br>
+"css/style.css">
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
 **[louisekanizsai]** - Gradient animation on input container<br>
 **[Timearchitecht)** - Confirmbox with removal of messages, css button fix when onfocus + hide scroll etc..<br>
 **[Ignacio-cl** - Hover effect on message box<br>
